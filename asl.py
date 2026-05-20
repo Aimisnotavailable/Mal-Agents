@@ -130,9 +130,9 @@ def generate_sentence(words):
     if not words:
         return "No words to generate a sentence."
     try:
-        list_of_words = ["Use", "Technology", "Good", "Help", "People"]
-        emotions = ["Neutral", "Neutral","Neutral","Neutral","Neutral",]
-        result = chain.invoke({"list_of_words": list_of_words, "emotions" : emotions})
+        # list_of_words = ["Use", "Technology", "Good", "Help", "People"]
+        # emotions = ["Neutral", "Neutral","Neutral","Neutral","Neutral",]
+        result = chain.invoke({"list_of_words": words, "emotions" : emotions})
         return result.strip()
     except Exception as e:
         print(f"LLM error: {e}")
