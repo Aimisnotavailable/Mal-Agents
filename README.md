@@ -40,8 +40,8 @@ A real‑time American Sign Language (ASL) recognition pipeline that collects in
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/sign-to-sentence.git
-cd sign-to-sentence
+git clone https://github.com/Aimisnotavailable/Mal-Agents.git
+cd Mal-Agents
 ```
 
 ### 2. Install Python dependencies
